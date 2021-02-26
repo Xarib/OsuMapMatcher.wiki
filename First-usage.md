@@ -10,4 +10,4 @@ Right click the song folder. Select properties. Then go to security. Copy the ob
 
 ![](https://github.com/Xarib/OsuMapMatcher/blob/main/OMM.Desktop/Images/song_folder.PNG)
 
-Go back to the OsuMapMatcher program and click the cogs. (On the left side). Paste the copied path to `Song path` and remove the old one. Then restart.
+Go back to the OsuMapMatcher program and click the cogs. (On the left side). Paste the copied path to `Song path` and remove the old one. Then restart the program.
