@@ -6,7 +6,7 @@ If you do, then you have to manually set the song folder path. The easiest way t
 
 ![button](https://raw.githubusercontent.com/Xarib/OsuMapMatcher/main/OMM.Desktop/Images/osu_folder.PNG)
 
-Right click the song folder. Select properties. Then go to security. Copy the object name.
+Right click the songs folder. Select properties. Then go to security. Copy the object name.
 
 ![](https://github.com/Xarib/OsuMapMatcher/blob/main/OMM.Desktop/Images/song_folder.PNG)
 
