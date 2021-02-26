@@ -6,8 +6,8 @@ If you do, then you have to manually set the song folder path. The easiest way t
 
 ![button](https://raw.githubusercontent.com/Xarib/OsuMapMatcher/main/OMM.Desktop/Images/osu_folder.PNG)
 
-Go to the song folder. In the song folder click the folder path above. After you clicked it you should be able to see the full path of the folder.
+Right click the song folder. Select properties. Then go to security. Copy the object name.
 
 ![](https://github.com/Xarib/OsuMapMatcher/blob/main/OMM.Desktop/Images/song_folder.PNG)
 
-Then copy the full folder path. Go back to the OsuMapMatcher program and click the cogs. (On the left side). Paste the copied path to `Song path` and remove the old one. Then restart.
+Go back to the OsuMapMatcher program and click the cogs. (On the left side). Paste the copied path to `Song path` and remove the old one. Then restart.
