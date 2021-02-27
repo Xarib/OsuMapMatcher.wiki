@@ -1,5 +1,7 @@
 You can access the program page via this URL: http://localhost:16302 after the program has started. For starting the program you just have to double click the .exe.
 
+> Info 1: If you select a map in osu! that map will also be selected in the program. Works the same like the osu-trainer program.
+
 When you select a song for the first time you may encounter this message.
 
 ![Error message](https://raw.githubusercontent.com/Xarib/OsuMapMatcher/main/OMM.Desktop/Images/path_not_found.PNG)
