@@ -1,3 +1,5 @@
+You can access the program page via this URL: http://localhost:16302 after the program has started. For starting the program you just have to double click the .exe.
+
 When you select a song for the first time you may encounter this message.
 
 ![Error message](https://raw.githubusercontent.com/Xarib/OsuMapMatcher/main/OMM.Desktop/Images/path_not_found.PNG)
@@ -10,5 +12,5 @@ Right click the songs folder. Select properties. Then go to security. Copy the o
 
 ![](https://github.com/Xarib/OsuMapMatcher/blob/main/OMM.Desktop/Images/song_folder.PNG)
 
-Go back to the OsuMapMatcher program and click the cogs. (On the left side). Paste the copied path to `Song path` and remove the old one. 
+Go back to the OsuMapMatcher program and click the cogs. (On the left side). Paste the copied path to `Song path` and remove the old one. Then press save. While doing this you should get a popup notifying you that the settings have been saved.
 # Then restart the program and refresh the page in the browser
